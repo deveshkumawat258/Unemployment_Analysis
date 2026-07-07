@@ -1,7 +1,7 @@
 # Analytical Report: COVID-19 Impact on Unemployment in India (2019-2020)
 
 **Date:** July 6, 2026  
-**Author:** Antigravity AI  
+**Author:** Devesh Kumawat  
 **Dataset Source:** India Unemployment Rate Records (May 2019 - October 2020)
 
 ---

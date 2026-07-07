@@ -1,6 +1,6 @@
 """
 Module: unemployment_analysis.py
-Author: Antigravity AI
+Author: Devesh Kumawat
 Purpose: Load, clean, analyze, and visualize the unemployment rate datasets in India before and during COVID-19.
 Date: 2026-07-06
 """
