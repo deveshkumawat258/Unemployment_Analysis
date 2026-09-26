@@ -246,7 +246,7 @@ def generate_visualizations(df1: pd.DataFrame, df2: pd.DataFrame, results: Dict[
     plt.figure(figsize=(10, 6))
     top_affected = results['state_period'].head(10).reset_index()
     
-    sns.barplot(data=top_affected, x='Absolute Increase', y='Region', 
+    sns.barplot(data=top_affected, x='Absolute Increase', y='Region', hue='Region', legend=False,
                 palette='Reds_r', edgecolor='none')
     
     plt.title('Top 10 Indian States Most Impacted by COVID-19 Lockdown\n(Absolute Increase in Unemployment Rate: Pre-COVID to Lockdown Peak)', 
